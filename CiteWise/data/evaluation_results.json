@@ -1,0 +1,159 @@
+{
+  "cases": 17,
+  "supported": 13,
+  "unsupported": 4,
+  "hit_at_1": 1.0,
+  "recall_at_3": 1.0,
+  "mean_reciprocal_rank": 1.0,
+  "unsupported_abstention": 1.0,
+  "results": [
+    {
+      "question": "How many business days does Labcorp take to send results?",
+      "expected": "tlc-02",
+      "retrieved": [
+        "tlc-02"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "I need to schedule a drug screening. What number do I call?",
+      "expected": "tlc-04",
+      "retrieved": [
+        "tlc-04"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "What should I send when my recent completed test is missing from TLC records?",
+      "expected": "tlc-03",
+      "retrieved": [
+        "tlc-03"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "How do I check my license status online?",
+      "expected": "tlc-05",
+      "retrieved": [
+        "tlc-05",
+        "tlc-06"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "What number and option is the licensing telephone service?",
+      "expected": "tlc-06",
+      "retrieved": [
+        "tlc-06"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "Where is the vehicle safety inspection facility?",
+      "expected": "tlc-07",
+      "retrieved": [
+        "tlc-07"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "How often does TLC inspect my for-hire vehicle for renewal?",
+      "expected": "tlc-08",
+      "retrieved": [
+        "tlc-08"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "Where can I find the public active driver dataset?",
+      "expected": "tlc-09",
+      "retrieved": [
+        "tlc-09"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "How early can I take my annual drug test?",
+      "expected": "tlc-01",
+      "retrieved": [
+        "tlc-01"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "What documents should current drivers bring to Labcorp?",
+      "expected": "tlc-04",
+      "retrieved": [
+        "tlc-04"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "How long will the drug screening result take to reach TLC?",
+      "expected": "tlc-02",
+      "retrieved": [
+        "tlc-02",
+        "tlc-04",
+        "tlc-01"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "Which official portal shows upcoming deadlines?",
+      "expected": "tlc-05",
+      "retrieved": [
+        "tlc-05"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "How can I check if a driver's license appears in the active list?",
+      "expected": "tlc-09",
+      "retrieved": [
+        "tlc-09"
+      ],
+      "rank": 1,
+      "passed": true
+    },
+    {
+      "question": "What's the best pizza recipe?",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "passed": true
+    },
+    {
+      "question": "Explain the orbit of Jupiter.",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "passed": true
+    },
+    {
+      "question": "Who won the basketball championship?",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "passed": true
+    },
+    {
+      "question": "How do I bake chocolate cookies?",
+      "expected": null,
+      "retrieved": [],
+      "rank": null,
+      "passed": true
+    }
+  ]
+}
