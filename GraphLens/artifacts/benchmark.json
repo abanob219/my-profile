@@ -1,0 +1,15 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "numpy": "2.3.5"
+  },
+  "resources": 180,
+  "learners": 120,
+  "requests": 120,
+  "k": 10,
+  "fit_ms": 8.803,
+  "p50_ms": 2.118,
+  "p95_ms": 3.545,
+  "scope": "In-process single sequential requests, not an HTTP load test. Synthetic dataset; machine-specific timings."
+}

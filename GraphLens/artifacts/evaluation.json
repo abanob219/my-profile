@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "catalog_size": 180,
+  "learners": 120,
+  "cutoff": 12,
+  "train_events": 1440,
+  "test_events": 480,
+  "k": 10,
+  "metrics": {
+    "popularity": {
+      "precision": 0.03583,
+      "recall": 0.08958,
+      "ndcg": 0.06974,
+      "mrr": 0.12298,
+      "hit_rate": 0.325,
+      "catalog_coverage": 0.08333
+    },
+    "content": {
+      "precision": 0.1775,
+      "recall": 0.44375,
+      "ndcg": 0.33046,
+      "mrr": 0.42226,
+      "hit_rate": 0.90833,
+      "catalog_coverage": 0.87222
+    },
+    "graph": {
+      "precision": 0.18917,
+      "recall": 0.47292,
+      "ndcg": 0.36006,
+      "mrr": 0.44321,
+      "hit_rate": 0.94167,
+      "catalog_coverage": 0.73333
+    },
+    "collaborative": {
+      "precision": 0.17417,
+      "recall": 0.43542,
+      "ndcg": 0.36274,
+      "mrr": 0.48281,
+      "hit_rate": 0.825,
+      "catalog_coverage": 0.95556
+    },
+    "hybrid": {
+      "precision": 0.21,
+      "recall": 0.525,
+      "ndcg": 0.41722,
+      "mrr": 0.52062,
+      "hit_rate": 0.925,
+      "catalog_coverage": 0.96111
+    }
+  },
+  "protocol": "Global chronological split; relevant items are withheld interactions from later sessions. Candidate set excludes previously seen items. Scores averaged equally across learners. This is a deterministic synthetic proxy, not a production or causal benchmark."
+}
